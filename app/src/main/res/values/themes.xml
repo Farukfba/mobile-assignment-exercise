@@ -1,0 +1,5 @@
+<resources>
+    <!-- Simple Material3 theme -->
+    <style name="Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar" />
+
+</resources>
