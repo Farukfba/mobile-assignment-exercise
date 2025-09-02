@@ -2,4 +2,17 @@
     <string name="app_name">Team Funny Face</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="todo">TODO</string>
+    <string name="john_doe">John Doe</string>
+    <string name="senior_android_developer">Senior Android Developer</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="follow">Follow</string>
+    <string name="_256">256</string>
+    <string name="posts">Posts</string>
+    <string name="_10_5k">10.5K</string>
+    <string name="followers">Followers</string>
+    <string name="_542">542</string>
+    <string name="following">Following</string>
+    <string name="passionate_about_creating_beautiful_and_functional_android_apps_love_clean_code_and_modern_design_patterns">Passionate about creating beautiful and functional Android apps. Love clean code and modern design patterns.</string>
+    <string name="todos">TODO</string>
 </resources>

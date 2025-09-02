@@ -1,13 +1,8 @@
-package com.example.myapp
+package com.example.myapplication
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
-import com.example.myapplication.ConstraintLayoutFragment
-import com.example.myapplication.GridLayoutFragment
-import com.example.myapplication.LinearLayoutFragment
-import com.example.myapplication.R
-import com.example.myapplication.RelativeLayoutFragment
 import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
