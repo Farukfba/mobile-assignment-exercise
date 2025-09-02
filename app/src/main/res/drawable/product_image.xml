@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="350dp"
+    android:height="350dp"
+    android:viewportWidth="350"
+    android:viewportHeight="350">
+    <!-- Background -->
+    <path
+        android:fillColor="@color/background"
+        android:pathData="M0,0h350v350H0V0z"/>
+
+    <!-- Headphones -->
+    <!-- Left ear cup -->
+    <circle
+        android:fillColor="@color/primary"
+        android:cx="120"
+        android:cy="180"
+        android:r="50"/>
+    <circle
+        android:fillColor="@color/primary_dark"
+        android:cx="120"
+        android:cy="180"
+        android:r="35"/>
+
+    <!-- Right ear cup -->
+    <circle
+        android:fillColor="@color/primary"
+        android:cx="230"
+        android:cy="180"
+        android:r="50"/>
+    <circle
+        android:fillColor="@color/primary_dark"
+        android:cx="230"
+        android:cy="180"
+        android:r="35"/>
+
+    <!-- Headband -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M120,130 Q175,80 230,130 Q225,120 175,120 Q125,120 120,130 Z"/>
+
+    <!-- Connection arms -->
+    <rect
+        android:fillColor="@color/primary_dark"
+        android:x="115"
+        android:y="130"
+        android:width="10"
+        android:height="30"/>
+    <rect
+        android:fillColor="@color/primary_dark"
+        android:x="225"
+        android:y="130"
+        android:width="10"
+        android:height="30"/>
+
+    <!-- Brand logo area -->
+    <circle
+        android:fillColor="@color/white"
+        android:cx="175"
+        android:cy="120"
+        android:r="8"/>
+</vector>
