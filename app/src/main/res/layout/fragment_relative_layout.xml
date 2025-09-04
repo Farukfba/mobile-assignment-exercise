@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Place this file in: app/src/main/res/layout/fragment_relative_layout.xml -->
 <RelativeLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -8,7 +7,7 @@
     android:layout_height="match_parent"
     android:background="@drawable/gradient_background">
 
-    <!-- Cover Image -->
+    <!-- Cover Image (can be replaced programmatically) -->
     <ImageView
         android:id="@+id/cover_image"
         android:layout_width="match_parent"
@@ -22,7 +21,7 @@
     <!-- Gradient Overlay -->
     <View
         android:layout_width="match_parent"
-        android:layout_height="200dp"
+        android:layout_height="0dp"
         android:background="@drawable/gradient_overlay"
         android:layout_alignParentTop="true"/>
 
@@ -43,23 +42,24 @@
             android:layout_height="wrap_content"
             android:padding="24dp">
 
-            <!-- Profile Picture -->
+            <!-- Profile Picture (static image in drawable) -->
             <androidx.cardview.widget.CardView
                 android:id="@+id/profile_pic_card"
                 android:layout_width="100dp"
                 android:layout_height="100dp"
                 android:layout_centerHorizontal="true"
-                android:layout_marginTop="-70dp"
+                android:layout_marginTop="-0dp"
                 app:cardCornerRadius="50dp"
                 app:cardElevation="4dp">
 
                 <ImageView
                     android:id="@+id/profile_picture"
+
                     android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:contentDescription="@string/todos"
+                    android:layout_height="wrap_content"
                     android:src="@drawable/profile_pic"
-                    android:scaleType="centerCrop"/>
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/todos"/>
             </androidx.cardview.widget.CardView>
 
             <!-- Username -->
@@ -67,7 +67,7 @@
                 android:id="@+id/username"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/john_doe"
+                android:text="@string/student_name"
                 android:textSize="24sp"
                 android:textStyle="bold"
                 android:textColor="@color/text_primary"
@@ -102,120 +102,7 @@
                 android:backgroundTint="@color/primary"
                 tools:ignore="HardcodedText" />
 
-            <!-- Follow Button -->
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_follow"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/follow"
-                android:layout_below="@id/user_title"
-                android:layout_alignParentStart="true"
-                android:layout_marginTop="24dp"
-                app:cornerRadius="20dp"
-                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                app:strokeColor="@color/primary"
-                app:strokeWidth="2dp"/>
-
         </RelativeLayout>
     </androidx.cardview.widget.CardView>
-
-    <!-- Stats Section -->
-    <LinearLayout
-        android:id="@+id/stats_section"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_below="@id/profile_card"
-        android:layout_marginTop="24dp"
-        android:layout_marginStart="24dp"
-        android:layout_marginEnd="24dp"
-        android:baselineAligned="false"
-        android:orientation="horizontal"
-        android:weightSum="3">
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical"
-            android:gravity="center">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/_256"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:textColor="@color/primary"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/posts"
-                android:textSize="12sp"
-                android:textColor="@color/text_secondary"/>
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical"
-            android:gravity="center">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/_10_5k"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:textColor="@color/primary"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/followers"
-                android:textSize="12sp"
-                android:textColor="@color/text_secondary"/>
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical"
-            android:gravity="center">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/_542"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:textColor="@color/primary"
-                tools:ignore="HardcodedText" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/following"
-                android:textSize="12sp"
-                android:textColor="@color/text_secondary"
-                tools:ignore="HardcodedText" />
-        </LinearLayout>
-    </LinearLayout>
-
-    <!-- Bio Section -->
-    <TextView
-        android:id="@+id/bio"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_below="@id/stats_section"
-        android:layout_marginTop="24dp"
-        android:layout_marginStart="24dp"
-        android:layout_marginEnd="24dp"
-        android:text="@string/passionate_about_creating_beautiful_and_functional_android_apps_love_clean_code_and_modern_design_patterns"
-        android:textSize="14sp"
-        android:textColor="@color/text_secondary"
-        android:lineSpacingExtra="4dp"/>
 
 </RelativeLayout>

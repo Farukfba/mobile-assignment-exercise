@@ -3,8 +3,8 @@
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="todo">TODO</string>
-    <string name="john_doe">John Doe</string>
-    <string name="senior_android_developer">Senior Android Developer</string>
+    <string name="student_name">Victor Loveday</string>
+    <string name="senior_android_developer">Computer Science Student</string>
     <string name="edit_profile">Edit Profile</string>
     <string name="follow">Follow</string>
     <string name="_256">256</string>
