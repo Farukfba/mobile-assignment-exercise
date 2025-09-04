@@ -24,7 +24,7 @@
             android:layout_height="match_parent"
             android:text="0"
             android:textSize="48sp"
-            android:textColor="@color/text_primary"
+            android:textColor="@color/white_secondary"
             android:gravity="end|center_vertical"
             android:padding="24dp"
             android:maxLines="2"
